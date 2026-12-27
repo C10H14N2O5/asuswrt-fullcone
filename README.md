@@ -59,3 +59,7 @@ dotnet publish src -c Release --no-restore -o dist
 旧版运行 `python -B -m unittest discover -s tests -v`。测试使用虚构设备和临时目录，不连接路由器。开发临时文件放入 `tmp/`，发布二进制放入 `dist/`，两者均排除在 Git 外。
 
 `local/` 包含真实设备信息、SSH 登录名、路由器主机公钥、生成的策略、运行日志及个人 ZIP，默认全部排除在 Git 之外。**不要上传整个工作目录或个人部署包。** 需要分发纯源码时，可用 `git archive --format=zip --prefix=asuswrt-fullcone/ -o asuswrt-fullcone-source.zip HEAD`，发布前复核归档内容。
+
+## 许可证
+
+本项目的原创代码采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 授权。第三方组件的许可信息见[第三方声明](THIRD-PARTY-NOTICES.txt)。
