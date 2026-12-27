@@ -1,5 +1,14 @@
 # Device inventories, generated deployment files and SSH material
 /local/
+/tmp/
+/dist/
+bin/
+obj/
+*.user
+credentials.dat
+credential-*.dat
+status.json
+config.json
 *.zip
 *.csv
 *.jsonl
